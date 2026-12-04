@@ -32,11 +32,11 @@
 <clipPath id="bar"><rect x="24" y="52" width="372" height="10" rx="5"/></clipPath>
 <rect class="track" x="24" y="52" width="372" height="10" rx="5"/>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="52" width="198.76" height="10" fill="#e34c26"/>
-<rect x="222.26" y="52" width="56.58" height="10" fill="#DA5B0B"/>
-<rect x="278.34" y="52" width="40.08" height="10" fill="#b07219"/>
-<rect x="317.92" y="52" width="39.37" height="10" fill="#3572A5"/>
-<rect x="356.79" y="52" width="22.00" height="10" fill="#663399"/>
+<rect x="24.00" y="52" width="198.69" height="10" fill="#e34c26"/>
+<rect x="222.19" y="52" width="56.56" height="10" fill="#DA5B0B"/>
+<rect x="278.25" y="52" width="40.20" height="10" fill="#b07219"/>
+<rect x="317.95" y="52" width="39.35" height="10" fill="#3572A5"/>
+<rect x="356.81" y="52" width="21.99" height="10" fill="#663399"/>
 <rect x="378.29" y="52" width="18.21" height="10" fill="#f1e05a"/>
 </g>
 <circle cx="29.0" cy="96" r="5" fill="#e34c26"/>
@@ -44,7 +44,7 @@
 <circle cx="215.0" cy="96" r="5" fill="#DA5B0B"/>
 <text class="label" x="226.0" y="100">Jupyter Notebook <tspan class="small">14.9%</tspan></text>
 <circle cx="29.0" cy="124" r="5" fill="#b07219"/>
-<text class="label" x="40.0" y="128">Java <tspan class="small">10.5%</tspan></text>
+<text class="label" x="40.0" y="128">Java <tspan class="small">10.6%</tspan></text>
 <circle cx="215.0" cy="124" r="5" fill="#3572A5"/>
 <text class="label" x="226.0" y="128">Python <tspan class="small">10.3%</tspan></text>
 <circle cx="29.0" cy="152" r="5" fill="#663399"/>
