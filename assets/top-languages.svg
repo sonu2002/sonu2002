@@ -32,12 +32,12 @@
 <clipPath id="bar"><rect x="24" y="52" width="372" height="10" rx="5"/></clipPath>
 <rect class="track" x="24" y="52" width="372" height="10" rx="5"/>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="52" width="198.58" height="10" fill="#e34c26"/>
-<rect x="222.08" y="52" width="56.53" height="10" fill="#DA5B0B"/>
-<rect x="278.11" y="52" width="40.38" height="10" fill="#b07219"/>
-<rect x="317.99" y="52" width="39.33" height="10" fill="#3572A5"/>
-<rect x="356.83" y="52" width="21.98" height="10" fill="#663399"/>
-<rect x="378.30" y="52" width="18.20" height="10" fill="#f1e05a"/>
+<rect x="24.00" y="52" width="198.54" height="10" fill="#e34c26"/>
+<rect x="222.04" y="52" width="56.52" height="10" fill="#DA5B0B"/>
+<rect x="278.05" y="52" width="40.46" height="10" fill="#b07219"/>
+<rect x="318.01" y="52" width="39.32" height="10" fill="#3572A5"/>
+<rect x="356.84" y="52" width="21.97" height="10" fill="#663399"/>
+<rect x="378.31" y="52" width="18.19" height="10" fill="#f1e05a"/>
 </g>
 <circle cx="29.0" cy="96" r="5" fill="#e34c26"/>
 <text class="label" x="40.0" y="100">HTML <tspan class="small">52.7%</tspan></text>
