@@ -29,7 +29,7 @@
 </style>
 <rect class="bg" x="0.5" y="0.5" rx="10" width="419" height="179"/>
 <text class="title" x="24" y="36">LeetCode</text>
-<text class="small" x="396" y="36" text-anchor="end">Rank 19,148 · sonuphogat0015</text>
+<text class="small" x="396" y="36" text-anchor="end">Rank 19,166 · sonuphogat0015</text>
 <circle class="ring-track" cx="84" cy="108" r="46" fill="none" stroke-width="7"/>
 <circle cx="84" cy="108" r="46" fill="none" stroke="#ffa116" stroke-width="7" stroke-linecap="round" stroke-dasharray="84.6 289.0" transform="rotate(-90 84 108)"/>
 <text class="big" x="84" y="114" text-anchor="middle">1,213</text>
@@ -43,7 +43,7 @@
 <rect class="track" x="170" y="115" width="226" height="7" rx="3.5"/>
 <rect x="170" y="115" width="69.6" height="7" rx="3.5" fill="#ffc01e"/>
 <text class="label" x="170" y="144" style="fill:#ef4743;font-weight:600">Hard</text>
-<text class="label" x="396" y="144" text-anchor="end"><tspan class="value" style="font-size:13px">232</tspan> / 1,000</text>
+<text class="label" x="396" y="144" text-anchor="end"><tspan class="value" style="font-size:13px">232</tspan> / 1,001</text>
 <rect class="track" x="170" y="151" width="226" height="7" rx="3.5"/>
 <rect x="170" y="151" width="52.4" height="7" rx="3.5" fill="#ef4743"/>
 </svg>
