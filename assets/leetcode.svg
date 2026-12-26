@@ -32,12 +32,12 @@
 <text class="small" x="396" y="36" text-anchor="end">Rank 18,856 · sonuphogat0015</text>
 <circle class="ring-track" cx="84" cy="108" r="46" fill="none" stroke-width="7"/>
 <circle cx="84" cy="108" r="46" fill="none" stroke="#ffa116" stroke-width="7" stroke-linecap="round" stroke-dasharray="85.1 289.0" transform="rotate(-90 84 108)"/>
-<text class="big" x="84" y="114" text-anchor="middle">1,222</text>
+<text class="big" x="84" y="114" text-anchor="middle">1,223</text>
 <text class="small" x="84" y="132" text-anchor="middle">solved</text>
 <text class="label" x="170" y="72" style="fill:#00b8a3;font-weight:600">Easy</text>
-<text class="label" x="396" y="72" text-anchor="end"><tspan class="value" style="font-size:13px">317</tspan> / 982</text>
+<text class="label" x="396" y="72" text-anchor="end"><tspan class="value" style="font-size:13px">318</tspan> / 982</text>
 <rect class="track" x="170" y="79" width="226" height="7" rx="3.5"/>
-<rect x="170" y="79" width="73.0" height="7" rx="3.5" fill="#00b8a3"/>
+<rect x="170" y="79" width="73.2" height="7" rx="3.5" fill="#00b8a3"/>
 <text class="label" x="170" y="108" style="fill:#ffc01e;font-weight:600">Medium</text>
 <text class="label" x="396" y="108" text-anchor="end"><tspan class="value" style="font-size:13px">670</tspan> / 2,166</text>
 <rect class="track" x="170" y="115" width="226" height="7" rx="3.5"/>
