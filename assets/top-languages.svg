@@ -32,11 +32,11 @@
 <clipPath id="bar"><rect x="24" y="52" width="372" height="10" rx="5"/></clipPath>
 <rect class="track" x="24" y="52" width="372" height="10" rx="5"/>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="52" width="197.78" height="10" fill="#e34c26"/>
-<rect x="221.28" y="52" width="56.30" height="10" fill="#DA5B0B"/>
-<rect x="277.08" y="52" width="41.49" height="10" fill="#b07219"/>
-<rect x="318.06" y="52" width="39.42" height="10" fill="#3572A5"/>
-<rect x="356.99" y="52" width="21.89" height="10" fill="#663399"/>
+<rect x="24.00" y="52" width="197.69" height="10" fill="#e34c26"/>
+<rect x="221.19" y="52" width="56.28" height="10" fill="#DA5B0B"/>
+<rect x="276.96" y="52" width="41.64" height="10" fill="#b07219"/>
+<rect x="318.10" y="52" width="39.41" height="10" fill="#3572A5"/>
+<rect x="357.00" y="52" width="21.88" height="10" fill="#663399"/>
 <rect x="378.38" y="52" width="18.12" height="10" fill="#f1e05a"/>
 </g>
 <circle cx="29.0" cy="96" r="5" fill="#e34c26"/>
